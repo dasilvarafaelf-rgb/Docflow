@@ -1,4 +1,7 @@
+
 streamlit>=1.40
-google-genai>=1.0
+groq
 python-dotenv>=1.0
 pandas>=2.0
+pypdf
+pymupdf
