@@ -95,7 +95,7 @@ def _pdf_para_conteudo(dados: bytes) -> list[dict]:
     if len(texto) >= 100:  # PDF digital
         return [{"type": "text", "text": f"Documento (PDF, texto extraído):\n\n{texto}"}]
 
-    import fitz  # pymupdf: PDF escaneado vira imagem (máx. 3 páginas na Groq)
+    import fitz  
 
     doc = fitz.open(stream=dados, filetype="pdf")
     imgs = [_img(p.get_pixmap(matrix=fitz.Matrix(1.5, 1.5)).tobytes("png"), "image/png") for p in list(doc)[:3]]
