@@ -1,4 +1,4 @@
-"""DocFlow - interface Streamlit. Rodar com: streamlit run app.py"""
+
 import json
 
 import pandas as pd
